@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VitalBand — Tu salud, monitorizada 24/7</title>
+    <meta name="description" content="VitalBand es un wearable médico que monitoriza tu ritmo cardíaco, oxígeno en sangre, sueño y actividad con precisión clínica.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                <span>VitalBand</span>
+            </a>
+            <nav class="nav-links" id="navLinks">
+                <a href="#features">Características</a>
+                <a href="#how">Cómo funciona</a>
+                <a href="#specs">Especificaciones</a>
+                <a href="#testimonials">Opiniones</a>
+                <a href="#contact" class="btn btn-primary btn-sm">Reservar</a>
+            </nav>
+            <button class="nav-toggle" id="navToggle" aria-label="Menú">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-container">
+            <div class="hero-content reveal">
+                <span class="tag">Aprobado por la FDA · CE Médico</span>
+                <h1>Tu salud, monitorizada con <span class="accent">precisión clínica</span>.</h1>
+                <p class="lead">VitalBand mide tu ritmo cardíaco, saturación de oxígeno, temperatura y sueño las 24 horas. Datos médicos en tiempo real, directamente en tu muñeca.</p>
+                <div class="hero-cta">
+                    <a href="#contact" class="btn btn-primary">Reservar ahora</a>
+                    <a href="#how" class="btn btn-ghost">Ver cómo funciona →</a>
+                </div>
+                <div class="hero-stats">
+                    <div><strong data-count="98">0</strong><span>% precisión</span></div>
+                    <div><strong data-count="14">0</strong><span>días de batería</span></div>
+                    <div><strong data-count="50000">0</strong><span>usuarios activos</span></div>
+                </div>
+            </div>
+            <div class="hero-visual reveal">
+                <div class="device-mock">
+                    <div class="device-screen">
+                        <div class="metric">
+                            <span class="metric-label">Ritmo cardíaco</span>
+                            <span class="metric-value"><span id="heartRate">72</span> <small>bpm</small></span>
+                        </div>
+                        <div class="pulse-line">
+                            <svg viewBox="0 0 200 60" preserveAspectRatio="none">
+                                <polyline points="0,30 30,30 40,10 50,50 60,30 90,30 100,15 110,45 120,30 200,30" fill="none" stroke="#2563eb" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <div class="mini-stats">
+                            <div><small>SpO₂</small><strong>98%</strong></div>
+                            <div><small>Temp</small><strong>36.6°</strong></div>
+                            <div><small>Sueño</small><strong>7h 42m</strong></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="section">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="eyebrow">Características</span>
+                <h2>Tecnología médica al alcance de tu mano</h2>
+                <p>Sensores de grado hospitalario en un dispositivo ligero y discreto.</p>
+            </div>
+            <div class="grid-features">
+                <div class="card reveal">
+                    <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div>
+                    <h3>ECG continuo</h3>
+                    <p>Detecta arritmias y fibrilación auricular con un electrocardiograma de un solo canal validado clínicamente.</p>
+                </div>
+                <div class="card reveal">
+                    <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+                    <h3>SpO₂ 24/7</h3>
+                    <p>Monitorización constante de la saturación de oxígeno, ideal para deportistas y pacientes respiratorios.</p>
+                </div>
+                <div class="card reveal">
+                    <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/></svg></div>
+                    <h3>Temperatura corporal</h3>
+                    <p>Sensor infrarrojo con precisión de ±0.1°C para detectar cambios sutiles en tu estado de salud.</p>
+                </div>
+                <div class="card reveal">
+                    <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></div>
+                    <h3>Análisis del sueño</h3>
+                    <p>Identifica fases REM, sueño profundo y posibles apneas con un informe nocturno detallado.</p>
+                </div>
+                <div class="card reveal">
+                    <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg></div>
+                    <h3>Alertas inteligentes</h3>
+                    <p>Notifica a tus contactos de emergencia ante caídas, taquicardias o anomalías graves.</p>
+                </div>
+                <div class="card reveal">
+                    <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></div>
+                    <h3>Historial médico</h3>
+                    <p>Comparte tus datos con tu médico mediante informes PDF compatibles con sistemas hospitalarios.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="how" class="section section-alt">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="eyebrow">Cómo funciona</span>
+                <h2>Tres pasos para empezar</h2>
+            </div>
+            <div class="steps">
+                <div class="step reveal">
+                    <div class="step-num">01</div>
+                    <h3>Colócate VitalBand</h3>
+                    <p>Sujétate la pulsera a la muñeca. Los sensores se calibran automáticamente en menos de 30 segundos.</p>
+                </div>
+                <div class="step reveal">
+                    <div class="step-num">02</div>
+                    <h3>Sincroniza la app</h3>
+                    <p>Conecta el dispositivo a la app de VitalBand vía Bluetooth y configura tu perfil médico.</p>
+                </div>
+                <div class="step reveal">
+                    <div class="step-num">03</div>
+                    <h3>Recibe insights</h3>
+                    <p>Consulta tus métricas, recibe alertas y comparte informes con tu profesional sanitario.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="specs" class="section">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="eyebrow">Especificaciones</span>
+                <h2>Diseñado para acompañarte</h2>
+            </div>
+            <div class="specs-grid">
+                <div class="spec reveal"><strong>Batería</strong><span>14 días de uso continuo</span></div>
+                <div class="spec reveal"><strong>Resistencia</strong><span>5 ATM (sumergible)</span></div>
+                <div class="spec reveal"><strong>Pantalla</strong><span>AMOLED 1.4" Always-On</span></div>
+                <div class="spec reveal"><strong>Sensores</strong><span>ECG, PPG, SpO₂, IR temp</span></div>
+                <div class="spec reveal"><strong>Conectividad</strong><span>Bluetooth 5.3 + LTE opcional</span></div>
+                <div class="spec reveal"><strong>Compatibilidad</strong><span>iOS 14+ / Android 9+</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="section section-alt">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="eyebrow">Opiniones</span>
+                <h2>Lo que dicen nuestros usuarios</h2>
+            </div>
+            <div class="testimonials">
+                <blockquote class="reveal">
+                    <p>"VitalBand detectó una arritmia que mi cardiólogo confirmó días después. Probablemente me salvó la vida."</p>
+                    <footer>— María L., 58 años</footer>
+                </blockquote>
+                <blockquote class="reveal">
+                    <p>"Como deportista, los datos de SpO₂ y recuperación me han permitido entrenar con mucha más inteligencia."</p>
+                    <footer>— Carlos R., triatleta</footer>
+                </blockquote>
+                <blockquote class="reveal">
+                    <p>"Los informes PDF son perfectos para mis consultas. Mis pacientes llegan con datos objetivos y útiles."</p>
+                    <footer>— Dra. Helena P., cardióloga</footer>
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="cta">
+        <div class="container cta-container reveal">
+            <h2>Reserva tu VitalBand hoy</h2>
+            <p>Recíbela en 7 días con 30 días de prueba sin compromiso.</p>
+            <form class="cta-form" id="reserveForm">
+                <input type="email" placeholder="tu@email.com" required>
+                <button type="submit" class="btn btn-primary">Reservar</button>
+            </form>
+            <p class="form-msg" id="formMsg"></p>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-container">
+            <div>
+                <div class="logo logo-light">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                    <span>VitalBand</span>
+                </div>
+                <p>Tecnología médica de confianza, en tu muñeca.</p>
+            </div>
+            <div class="footer-links">
+                <div>
+                    <h4>Producto</h4>
+                    <a href="#features">Características</a>
+                    <a href="#specs">Especificaciones</a>
+                    <a href="#contact">Reservar</a>
+                </div>
+                <div>
+                    <h4>Empresa</h4>
+                    <a href="#">Sobre nosotros</a>
+                    <a href="#">Prensa</a>
+                    <a href="#">Contacto</a>
+                </div>
+                <div>
+                    <h4>Legal</h4>
+                    <a href="#">Privacidad</a>
+                    <a href="#">Términos</a>
+                    <a href="#">Certificaciones</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <small>© 2026 VitalBand Health Inc. Todos los derechos reservados.</small>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
